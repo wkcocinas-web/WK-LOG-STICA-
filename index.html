@@ -44,8 +44,8 @@ main{padding:26px;min-width:0}.top{display:flex;align-items:center;justify-conte
 <div id="modalBack" class="modalback hidden" onclick="if(event.target===this)closeModal()"><div class="modal"><div class="modalhead"><h2 id="modalTitle">Nuevo pedido</h2><button class="btn secondary" onclick="closeModal()">Cerrar ✕</button></div><div id="modalBody"></div></div></div>
 <div id="toast" class="toast hidden"></div>
 <script>
-const SUPABASE_URL="PEGA_AQUI_URL_DEL_NUEVO_PROYECTO";
-const SUPABASE_ANON_KEY="PEGA_AQUI_PUBLISHABLE_KEY_DEL_NUEVO_PROYECTO";
+const SUPABASE_URL="https://yovzstgjctbtrxxwtfhc.supabase.co";
+const SUPABASE_ANON_KEY="sb_publishable_tgt26BxJ4WmTf_FQHVQ_Q_o-GfrS-s";
 let sb=null, orders=[], currentUser=null, editingId=null;
 const $=id=>document.getElementById(id);
 const fmt=(n,d=2)=>Number(n||0).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
