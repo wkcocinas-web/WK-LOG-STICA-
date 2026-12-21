@@ -32,7 +32,7 @@ main{padding:26px;min-width:0}.top{display:flex;align-items:center;justify-conte
 <nav class="nav"><button class="active" data-page="home" onclick="go('home',this)">⌂ Inicio</button><button data-page="orders" onclick="go('orders',this)">▦ Pedidos</button><button data-page="calendar" onclick="go('calendar',this)">▣ Calendario</button><button data-page="calc" onclick="go('calc',this)">▤ Calculadora</button><button data-page="reports" onclick="go('reports',this)">▥ Informes</button></nav>
 <div class="sidefoot">W&K LOGÍSTICA SL<br>Panel de operaciones</div></aside>
 <main><header class="top"><div><h1 id="pageTitle">Control logístico</h1><p id="pageSub">Seguimiento de pedidos y entregas</p></div><div class="actions"><span id="userEmail" class="userline"></span><button class="btn secondary" onclick="signOut()">Salir</button></div></header>
-<section id="home" class="page active">
+<section id="home" class="page active"><div class="hidden"><span id="activeCount">0</span><span id="todayCount">0</span><span id="pendingCount">0</span></div>
 <div class="home-hero"><div><span class="eyebrow">WK LOGÍSTICA · CONTROL DE OPERACIONES</span><h2>Todo el movimiento, <em>bajo control.</em></h2><p>Consulta el estado de cada pedido y sigue su recorrido desde un único lugar.</p></div><div class="hero-mark"><span>WK</span><small>LOGISTICS<br>CONTROL</small></div></div>
 <div class="sectionhead home-sectionhead"><div><span class="eyebrow">VISTA GENERAL</span><h2>Estado de la mercancía</h2></div><span class="notice">Selecciona un área para ver sus pedidos</span></div>
 <div class="status-board home-status-board">
